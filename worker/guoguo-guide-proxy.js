@@ -16,10 +16,12 @@ const ORIGIN = 'https://neilhuang01428.github.io/guoguo-customer-service'
 /* ── GA4 流量分析（只注入導外版；與賣場同一個資源 → 可追「看教學→回賣場→下單」導購全貌）
    含事件：shop_click / related_click / line_click / call_click / mail_click / map_click
    related_click 的 slot 是 related-1／2／3（版位順序）＋ source=manual｜auto，
-   用來回答「手動設定的那些，點擊率有沒有真的比自動遞補高」。 ── */
+   用來回答「手動設定的那些，點擊率有沒有真的比自動遞補高」。
+   site_platform:'guide' 掛在 config 上 → 每個事件都帶平台標籤
+   （庫存網站＝stock_com、官網 Duda＝(not set)；GA4 需註冊成「事件範圍」自訂維度才看得到）。 ── */
 const GA4_ID = 'G-8R0EYJ91SJ'
 const ANALYTICS = `<script async src="https://www.googletagmanager.com/gtag/js?id=${GA4_ID}"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${GA4_ID}');
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${GA4_ID}',{site_platform:'guide'});
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';var slot=a.getAttribute('data-slot')||'other';if(a.classList.contains('gg-back')||a.classList.contains('gg-shop'))gtag('event','shop_click',{link_url:h,slot:slot});else if(a.classList.contains('gg-rr-card'))gtag('event','related_click',{link_url:h,slot:slot,source:a.getAttribute('data-source')||''});else if(a.classList.contains('gg-guidehome'))gtag('event','guide_home_click',{link_url:h});else if(h.indexOf('lin.ee')>-1)gtag('event','line_click',{link_url:h});else if(h.indexOf('tel:')===0)gtag('event','call_click',{link_url:h});else if(h.indexOf('mailto:')===0)gtag('event','mail_click',{link_url:h});else if(h.indexOf('maps.')>-1)gtag('event','map_click',{link_url:h})},true);</script>`
 
 /* ── 官方聯絡資料（只出現在導外版）────────────────────────────── */
