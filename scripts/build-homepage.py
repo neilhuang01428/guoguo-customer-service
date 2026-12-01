@@ -203,14 +203,14 @@ def render_jsonld(articles, neutral=False):
                     "url": "https://www.guoguo.tw/",
                     "logo": {"@type": "ImageObject", "url": ORG_LOGO},
                     "image": ORG_LOGO,
-                    "telephone": "+886-906-536-833",
+                    "telephone": "+886-2-6634-7679",
                     "email": "superior.ipad.tw@gmail.com",
                     "address": {
                         "@type": "PostalAddress",
-                        "streetAddress": "景興路23巷6弄11號4樓",
+                        "streetAddress": "景福街66號1樓",
                         "addressLocality": "文山區",
                         "addressRegion": "臺北市",
-                        "postalCode": "11685",
+                        "postalCode": "11674",
                         "addressCountry": "TW",
                     },
                     "sameAs": [

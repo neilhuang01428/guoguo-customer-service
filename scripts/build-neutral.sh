@@ -243,8 +243,8 @@ echo "▸ 建 Pagefind 全文搜尋索引（npx pagefind --site ${OUT}）"
 npx -y pagefind@1 --site "$OUT"
 
 # 4) 洩漏檢查守門：dist/ 內若出現任何「果果導流資訊」就中止部署
-#    （品牌名「果果國際」允許；只擋連結/聯絡方式。電話只擋果果真實號碼 0906-536-833，教學裡的範例號碼放行）
-LEAK='guoguo\.tw|guoguostock|lin\.ee|@guoguo|0906[- ]?536[- ]?833|superior\.ipad\.tw|景興路|文山區|11685|maps\.app\.goo\.gl|facebook\.com'
+#    （品牌名「果果國際」允許；只擋連結/聯絡方式。電話只擋果果真實號碼（現行 02-6634-7679；舊號 0906-536-833 也照擋，防殘留），教學裡的範例號碼放行）
+LEAK='guoguo\.tw|guoguostock|lin\.ee|@guoguo|0906[- ]?536[- ]?833|(02[- ]?)?6634[- ]?7679|superior\.ipad\.tw|景興路|景福街|文山區|11685|11674|maps\.app\.goo\.gl|facebook\.com'
 if grep -rEnI "$LEAK" "$OUT"; then
   echo ""
   echo "❌ 洩漏檢查失敗：上列位置出現導外資訊 → 中止部署（不要讓它上中性網域）。"

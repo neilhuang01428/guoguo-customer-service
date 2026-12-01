@@ -28,10 +28,10 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 const C = {
   line:  'https://lin.ee/TOSchgh',
   lineId:'@guoguo.tw',
-  tel:   '0906-536-833',
+  tel:   '02-6634-7679',
   email: 'superior.ipad.tw@gmail.com',
-  map:   'https://maps.app.goo.gl/kWKVVK7V8JtQ4vHa9',
-  addr:  '11685 臺北市文山區景興路23巷6弄11號4樓',
+  map:   'https://maps.app.goo.gl/B6Ye3LzZeXSzQuwUA',
+  addr:  '11674 臺北市文山區景福街66號1樓',
   shop:  'https://www.guoguo.tw/shop',
   fb:    'https://www.facebook.com/profile.php?id=100070652028382',
   stock: 'https://www.guoguostock.com/',
@@ -211,14 +211,14 @@ async function buildArticleHead(slug) {
         name: '果果國際 GUOGUO INTERNATIONAL',
         url: 'https://www.guoguo.tw/',
         logo: { '@type': 'ImageObject', url: logo },
-        telephone: '+886-906-536-833',
+        telephone: '+886-2-6634-7679',
         email: C.email,
         address: {
           '@type': 'PostalAddress',
-          streetAddress: '景興路23巷6弄11號4樓',
+          streetAddress: '景福街66號1樓',
           addressLocality: '文山區',
           addressRegion: '臺北市',
-          postalCode: '11685',
+          postalCode: '11674',
           addressCountry: 'TW',
         },
         sameAs: [C.fb, C.stock],
@@ -789,7 +789,7 @@ const FOOTER = `<footer class="gg-foot">
       <a href="mailto:${C.email}">${I.mail} ${C.email}</a>
     </div>
     <div class="gg-col"><h5>門市・時間</h5>
-      <a href="${C.map}" target="_blank" rel="noopener">${I.pin} 台北文山・景興路23巷6弄11號4樓</a>
+      <a href="${C.map}" target="_blank" rel="noopener">${I.pin} 台北文山・景福街66號1樓</a>
       <span class="gg-line2">${I.clock} 客服時間 ${C.hours}</span>
     </div>
     <div class="gg-col"><h5>更多</h5>
