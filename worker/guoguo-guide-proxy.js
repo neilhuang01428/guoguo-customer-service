@@ -29,7 +29,7 @@ const C = {
   line:  'https://lin.ee/TOSchgh',
   lineId:'@guoguo.tw',
   tel:   '02-6634-7679',
-  email: 'superior.ipad.tw@gmail.com',
+  email: 'service@guoguo.tw',
   map:   'https://maps.app.goo.gl/B6Ye3LzZeXSzQuwUA',
   addr:  '11674 臺北市文山區景福街66號1樓',
   shop:  'https://www.guoguo.tw/shop',

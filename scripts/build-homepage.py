@@ -204,7 +204,7 @@ def render_jsonld(articles, neutral=False):
                     "logo": {"@type": "ImageObject", "url": ORG_LOGO},
                     "image": ORG_LOGO,
                     "telephone": "+886-2-6634-7679",
-                    "email": "superior.ipad.tw@gmail.com",
+                    "email": "service@guoguo.tw",
                     "address": {
                         "@type": "PostalAddress",
                         "streetAddress": "景福街66號1樓",
